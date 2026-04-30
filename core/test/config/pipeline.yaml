@@ -1,0 +1,11 @@
+slip:
+  type: SlipAnalyzer
+  enable: true
+  params:
+    epsilon: 0.001
+
+command_deviation:
+  type: CommandDeviationAnalyzer
+  enable: true
+  params:
+    epsilon: 0.001
